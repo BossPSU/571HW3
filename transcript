@@ -1,0 +1,82 @@
+# //  Questa Sim-64
+# //  Version 2021.3_1 linux_x86_64 Aug 15 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do run_fp_sum_significands.do
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 15:15:57 on Nov 26,2025
+# vlog -reportprogress 300 fp_pkg.sv fp_sum_significands.sv fp_sum_significands_tb.sv 
+# -- Compiling package fp_pkg
+# -- Compiling package fp_sum_significands_sv_unit
+# -- Importing package fp_pkg
+# -- Compiling module fp_sum_significands
+# -- Compiling package fp_sum_significands_tb_sv_unit
+# -- Compiling module fp_sum_significands_tb
+# 
+# Top level modules:
+# 	fp_sum_significands_tb
+# End time: 15:16:02 on Nov 26,2025, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vopt 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 15:16:03 on Nov 26,2025
+# vopt -reportprogress 300 work.fp_sum_significands_tb -o fp_sum_significands_tb_opt "+acc" 
+# 
+# Top level modules:
+# 	fp_sum_significands_tb
+# 
+# Analyzing design...
+# -- Loading module fp_sum_significands_tb
+# -- Loading module fp_sum_significands
+# Incremental compilation check found 3 design-units (out of 5) may be reused.
+# Optimizing 2 design-units (inlining 0/2 module instances):
+# -- Optimizing package fp_sum_significands_tb_sv_unit(fast)
+# -- Optimizing module fp_sum_significands_tb(fast)
+# Optimized design name is fp_sum_significands_tb_opt
+# End time: 15:16:16 on Nov 26,2025, Elapsed time: 0:00:13
+# Errors: 0, Warnings: 0
+# vsim fp_sum_significands_tb_opt 
+# Start time: 15:16:17 on Nov 26,2025
+# Loading sv_std.std
+# Loading work.fp_pkg(fast)
+# Loading work.fp_sum_significands_tb_sv_unit(fast)
+# Loading work.fp_sum_significands_tb(fast)
+# Loading work.fp_sum_significands_sv_unit(fast)
+# Loading work.fp_sum_significands(fast)
+# SUM: expected 0xc00000, actual 0x400000
+# SUM: expected 0xc00000, actual 0x800000
+# SUM: expected 0x500000, actual 0x900000
+# PASS
+# PASS
+# PASS
+# SUM: expected 0x2c2a50, actual 0x479d1c
+# SUM: expected 0x351c44, actual 0x6d02a0
+# PASS
+# PASS
+# PASS
+# PASS
+# SUM: expected 0x22792d, actual 0x42c1e7
+# PASS
+# PASS
+# SUM: expected 0x2b4b29, actual 0xc17e57
+# SUM: expected 0xb7907, actual 0x8b6ba9
+# PASS
+# SUM: expected 0xc391, actual 0xad285b
+# PASS
+# SUM: expected 0x4b780, actual 0x423e0e
+# PASS
+# PASS
+# PASS
+# PASS
+# PASS
+# End time: 15:17:09 on Nov 26,2025, Elapsed time: 0:00:52
+# Errors: 0, Warnings: 0
